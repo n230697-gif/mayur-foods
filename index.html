@@ -1,0 +1,70 @@
+<!DOCTYPE>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name=""viewport
+      content="width=device-width,initial-scale=1.0">  
+        <title>MAYUR FOODS - Homemade Andhra Foods</title>
+        <!--connecting CSS-->
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!--Navigation Bar-->
+        <header>
+            <h1>MAYUR FOODS</h1>
+            <LOGO><IMG SRC="A.JPG" width="150PX; HEIGHT=150PX"></LOGO>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                        </nav>
+                        <div class="cart">
+                         Cart:<span id="cart-count">0</span>   
+                        </div>
+        </header>
+        <!--Home Section-->
+        <section id="home" class="hero">
+            <h2>WELCOME TO MAYUR FOODS</h2>
+        <P>
+            Enjoy Delicious Homemade Andhra Foods and Traditional Tastes 
+        </P>
+        <a href="#products" class="shop-btn">
+            SHOP NOW
+        </a>
+        </section>
+        <!--Search Section-->
+        <section class="Search Section">
+            <input
+            type="text"
+            id="search"
+            placeholder="Search your Favourite Food.."
+            >
+        </section>
+        <!--Product Section-->
+        <section id="Products">
+            <h2>OUR DELICIOUS PRODUCTS</h2>
+            <div class="categories">
+                <button onclick="filterProducts('ALL')">
+                    ALL
+                </button>
+               <button onclick="filterproducts('sweets')">
+                sweets
+               </button>
+               <button onclick="filterproducts('snacks')">
+                snacks
+               </button>
+               <button onclick="filterproducts('pickles')">
+                pickles
+               </button>
+            </div>
+            <!--product display-->
+            <div
+            id="product-list"
+            class="product-container"
+            >
+        </div>
+        </section>
+        
+        </body>
+    </html>
